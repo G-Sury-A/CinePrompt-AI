@@ -1,0 +1,5 @@
+{
+  "name": "CinePrompt AI",
+  "description": "A professional video prompt engineering tool that generates highly detailed, software-specific JSON prompts for AI video generators (Veo, Sora, etc.) and features an integrated element visualizer using Gemini's image generation capabilities.",
+  "requestFramePermissions": []
+}
